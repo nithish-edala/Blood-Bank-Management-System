@@ -1,0 +1,5 @@
+node_modules/
+.env
+mingit/
+mingit.zip
+blood-bank-system.zip
